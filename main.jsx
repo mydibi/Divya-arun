@@ -58,21 +58,37 @@ function App() {
         </section>
       ) : (
         <>
-            <div className="falling-petals" aria-hidden="true">
-    {Array.from({ length: 22 }, (_, i) => (
-      <span
-        key={i}
-        style={{
-          left: `${(i * 37) % 100}%`,
-          animationDelay: `${-(i % 10) * 1.8}s`,
-          animationDuration: `${10 + (i % 6)}s`,
-          fontSize: `${13 + (i % 4) * 5}px`
-        }}
-      >
-        {i % 4 === 0 ? '✦' : i % 4 === 1 ? '✧' : i % 4 === 2 ? '⋆' : '✨'}
-      </span>
-    ))}
-  </div>
+          
+<div className="falling-petals" aria-hidden="true">
+  {Array.from({ length: 32 }, (_, i) => (
+    <div
+      className="petal"
+      key={i}
+      style={{
+        "--x": `${(i * 37) % 100}%`,
+        "--size": `${14 + (i % 5) * 4}px`,
+        "--drift": `${(i % 2 === 0 ? 1 : -1) * (60 + (i % 4) * 30)}px`,
+        "--spin": `${i % 2 === 0 ? 360 : -360}deg`,
+        "--fall-duration": `${8 + (i % 7)}s`,
+        "--sway-duration": `${2.5 + (i % 4) * 0.6}s`,
+        "--delay": `${-(i % 12)}s`,
+        "--opacity": `${0.6 + (i % 4) * 0.1}`
+      }}
+    >
+      <div className="petal-inner">
+        <svg viewBox="0 0 40 40">
+          <path
+            d="M20 3 C29 3, 36 11, 35 21 C34 30, 26 36, 20 38 C14 36, 6 30, 5 21 C4 11, 11 3, 20 3 Z"
+            fill={
+              ["#e11d48", "#be123c", "#fb7185", "#9f1239"][i % 4]
+            }
+          />
+        </svg>
+      </div>
+    </div>
+  ))}
+</div>
+
           <header className="site-header">
             <a className="header-brand" href="#invitation">
               ✦ ARUN &amp; DIVYA ✦
