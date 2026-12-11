@@ -58,6 +58,21 @@ function App() {
         </section>
       ) : (
         <>
+            <div className="falling-petals" aria-hidden="true">
+    {Array.from({ length: 22 }, (_, i) => (
+      <span
+        key={i}
+        style={{
+          left: `${(i * 37) % 100}%`,
+          animationDelay: `${-(i % 10) * 1.8}s`,
+          animationDuration: `${10 + (i % 6)}s`,
+          fontSize: `${13 + (i % 4) * 5}px`
+        }}
+      >
+        {i % 3 === 0 ? '🌸' : i % 3 === 1 ? '🌷' : '✿'}
+      </span>
+    ))}
+  </div>
           <header className="site-header">
             <a className="header-brand" href="#invitation">
               ✦ ARUN &amp; DIVYA ✦
