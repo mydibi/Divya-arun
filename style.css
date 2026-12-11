@@ -311,7 +311,9 @@ body {
   flex-direction: column;
   gap: 3px;
   margin: 0;
-  font: clamp(58px, 13vw, 100px) 'Great Vibes', cursive;
+  font: clamp(58px, 13vw, 100px) 'Cormorant Garamond', serif;
+font-style: italic;
+font-weight: 600;
   color: #fff4e5;
   text-shadow: 0 3px 20px #0005;
 }
