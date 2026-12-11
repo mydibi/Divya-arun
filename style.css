@@ -820,38 +820,53 @@ body {
     font-size: 26px;
   }
 }
-/* GOLDEN SPARKLING STARS */
 
 .falling-petals {
   position: fixed;
   inset: 0;
-  width: 100%;
-  height: 100%;
-  overflow: hidden;
   pointer-events: none;
+  overflow: hidden;
   z-index: 4;
 }
 
-.falling-petals span {
+.petal {
   position: absolute;
-  top: 0;
-  color: #f8d982;
-  text-shadow:
-    0 0 5px #ffe7a0,
-    0 0 12px #e9bd55,
-    0 0 22px #d8a83d;
-  animation: starSparkle ease-in-out infinite;
+  top: -10vh;
+  left: var(--x);
+  width: var(--size);
+  height: var(--size);
+  opacity: var(--opacity);
+  animation: roseFall var(--fall-duration) linear var(--delay) infinite;
 }
 
-@keyframes starSparkle {
-  0%, 100% {
-    opacity: 0.15;
-    transform: scale(0.5) rotate(0deg);
-  }
+.petal-inner {
+  width: 100%;
+  height: 100%;
+  animation: roseSway var(--sway-duration) ease-in-out var(--delay) infinite alternate;
+}
 
-  50% {
-    opacity: 1;
-    transform: scale(1.3) rotate(45deg);
+.petal svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 3px 5px rgba(0,0,0,.25));
+}
+
+@keyframes roseFall {
+  0% {
+    transform: translate3d(0,-10vh,0) rotate(0deg);
+  }
+  100% {
+    transform: translate3d(var(--drift),110vh,0) rotate(var(--spin));
+  }
+}
+
+@keyframes roseSway {
+  0% {
+    transform: translateX(-18px) rotateY(-25deg);
+  }
+  100% {
+    transform: translateX(18px) rotateY(25deg);
   }
 }
 
