@@ -60,27 +60,27 @@ function App() {
         <>
           
 <div className="falling-petals" aria-hidden="true">
-  {Array.from({ length: 32 }, (_, i) => (
+  {Array.from({ length: 14 }, (_, i) => (
     <div
       className="petal"
       key={i}
-      style={{
-        "--x": `${(i * 37) % 100}%`,
-        "--size": `${14 + (i % 5) * 4}px`,
-        "--drift": `${(i % 2 === 0 ? 1 : -1) * (60 + (i % 4) * 30)}px`,
-        "--spin": `${i % 2 === 0 ? 360 : -360}deg`,
-        "--fall-duration": `${8 + (i % 7)}s`,
-        "--sway-duration": `${2.5 + (i % 4) * 0.6}s`,
-        "--delay": `${-(i % 12)}s`,
-        "--opacity": `${0.6 + (i % 4) * 0.1}`
-      }}
+     style={{
+  "--x": `${(i * 71) % 100}%`,
+  "--size": `${8 + (i % 4) * 2}px`,
+  "--drift": `${(i % 2 === 0 ? 1 : -1) * (35 + (i % 3) * 15)}px`,
+  "--spin": `${i % 2 === 0 ? 360 : -360}deg`,
+  "--fall-duration": `${12 + (i % 5) * 2}s`,
+  "--sway-duration": `${4 + (i % 3)}s`,
+  "--delay": `${-(i % 12)}s`,
+  "--opacity": `${0.35 + (i % 3) * 0.07}`
+}}
     >
       <div className="petal-inner">
         <svg viewBox="0 0 40 40">
           <path
             d="M20 3 C29 3, 36 11, 35 21 C34 30, 26 36, 20 38 C14 36, 6 30, 5 21 C4 11, 11 3, 20 3 Z"
             fill={
-              ["#e11d48", "#be123c", "#fb7185", "#9f1239"][i % 4]
+              ["#f8c7d4", "#f4b6c7", "#f9dce3", "#eaa8bb"][i % 4]
             }
           />
         </svg>
