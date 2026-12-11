@@ -400,7 +400,7 @@ font-weight: 600;
 }
 
 .pink-card h2 {
-  font: clamp(45px, 10vw, 70px) 'Great Vibes', cursive;
+  font: italic 600 clamp(45px, 10vw, 70px) 'Cormorant Garamond', serif;
   margin: 12px 0 0;
   color: #57405b;
 }
