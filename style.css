@@ -661,7 +661,7 @@ font-weight: 600;
 }
 
 .closing-names {
-  font: clamp(48px, 11vw, 76px) 'Great Vibes';
+  font: italic 600 clamp(48px, 11vw, 76px) 'Cormorant Garamond', serif;
   color: #fff1dd;
 }
 
