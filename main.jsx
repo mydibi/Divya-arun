@@ -10,6 +10,27 @@ const functionMap =
 const receptionMap =
   'https://www.google.com/maps/search/?api=1&query=Sabaris+Convention+Centre+Haripad';
 
+const CalendarIcon = () => (
+  <svg className="detail-icon" viewBox="0 0 24 24">
+    <rect x="3" y="5" width="18" height="16" rx="2" />
+    <path d="M16 3v4M8 3v4M3 10h18" />
+  </svg>
+);
+
+const ClockIcon = () => (
+  <svg className="detail-icon" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9" />
+    <path d="M12 7v5l3 2" />
+  </svg>
+);
+
+const LocationIcon = () => (
+  <svg className="detail-icon" viewBox="0 0 24 24">
+    <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+    <circle cx="12" cy="10" r="2.5" />
+  </svg>
+);
+
 function App() {
   const [opened, setOpened] = useState(false);
   const [now, setNow] = useState(new Date());
@@ -175,10 +196,10 @@ useEffect(() => {
                 <div className="event-icon">❀</div>
                 <p className="eyebrow">THE WEDDING</p>
                 <h3>Wedding Ceremony</h3>
-                <p className="event-date">15 January 2027 · Friday</p>
+                <p className="event-date"><CalendarIcon /> 15 January 2027 · Friday</p>
 
                 <div className="event-location">
-                  <span>⌖</span>
+                  <span><LocationIcon /></span>
                   <div>
                     <strong>Guruvayur Sree Krishna Temple</strong>
                     <small>Guruvayur, Kerala</small>
@@ -194,7 +215,7 @@ useEffect(() => {
                 <div className="event-icon">✧</div>
                 <p className="eyebrow">WEDDING FUNCTION</p>
                 <h3>A gathering of joy</h3>
-                <p className="event-date">15 January 2027 · Friday</p>
+                <p className="event-date"><CalendarIcon /> 15 January 2027 · Friday</p>
 
                 <div className="event-location">
                   <span>⌖</span>
@@ -204,7 +225,7 @@ useEffect(() => {
                   </div>
                 </div>
 
-                <p className="event-time">◷ &nbsp; 12:10 PM – 12:30 PM</p>
+                <p className="event-time"><ClockIcon /> 12:10 PM – 12:30 PM</p>
 
                 <a href={functionMap} target="_blank" rel="noreferrer">
                   VIEW FUNCTION LOCATION ↗
@@ -230,8 +251,8 @@ useEffect(() => {
                 </div>
                 <div className="timeline-content">
                   <h3>Wedding Day</h3>
-                  <p>⌖ &nbsp; Guruvayur Sree Krishna Temple</p>
-                  <small>◷ &nbsp; Wedding function · 12:10 PM – 12:30 PM</small>
+                  <p><LocationIcon /> &nbsp; Guruvayur Sree Krishna Temple</p>
+                  <small><ClockIcon /> &nbsp; Wedding function · 12:10 PM – 12:30 PM</small>
                 </div>
               </article>
 
@@ -242,35 +263,50 @@ useEffect(() => {
                 </div>
                 <div className="timeline-content">
                   <h3>Wedding Reception</h3>
-                  <p>⌖ &nbsp; Sabaris Convention Centre</p>
-                  <small>⌖ Haripad &nbsp; · &nbsp; ◷ 5:30 PM onwards</small>
+                  <p><LocationIcon /> &nbsp; Sabaris Convention Centre, Haripad</p>
+                   <small><ClockIcon /> &nbsp; 5:30 PM onwards</small>
                 </div>
               </article>
             </div>
           </section>
 
-          {/* RECEPTION INVITATION */}
-          <section className="reception-section page animate-on-scroll" id="reception">
-            <div className="reception-card">
-              <p className="eyebrow">YOU ARE CORDIALLY INVITED TO OUR</p>
-              <div className="reception-flower">✿</div>
-              <h2>Reception</h2>
-              <p className="reception-date">SUNDAY · 17 JANUARY 2027</p>
+          
+{/* RECEPTION INVITATION */}
+<section className="reception-section page animate-on-scroll" id="reception">
+  <div className="reception-card">
 
-              <div className="reception-divider">✧</div>
+    <p className="eyebrow">YOU ARE CORDIALLY INVITED TO</p>
 
-              <h3>Sabaris Convention Centre</h3>
-              <p className="reception-place">⌖ &nbsp; Haripad, Kerala</p>
+    <div className="reception-flower">✿</div>
 
-              <div className="reception-time">
-                ◷ &nbsp; 5:00 PM ONWARDS
-              </div>
+    <p className="reception-subtitle">Wedding</p>
+    <h2 className="reception-title">Reception</h2>
 
-              <a href={receptionMap} target="_blank" rel="noreferrer">
-                GET DIRECTIONS ↗
-              </a>
-            </div>
-          </section>
+    <p className="reception-date">
+      <CalendarIcon /> &nbsp; SUNDAY · 17 JANUARY 2027
+    </p>
+
+    <div className="reception-divider">✧</div>
+
+    <h3 className="reception-venue">
+      Sabaris Convention Centre
+    </h3>
+
+    <p className="reception-place">
+      <LocationIcon /> &nbsp; Haripad, Kerala
+    </p>
+
+    <div className="reception-time">
+      <ClockIcon /> &nbsp; 5:30 PM ONWARDS
+    </div>
+
+    <a href={receptionMap} target="_blank" rel="noreferrer">
+      GET DIRECTIONS ↗
+    </a>
+
+  </div>
+</section>
+
 
           {/* COUNTDOWN */}
          <section className="countdown-section page animate-on-scroll">
