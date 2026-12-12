@@ -825,11 +825,7 @@ body {
 /* 16 Glowing Falling Wedding Petals */
 
 .falling-petals {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  overflow: hidden;
-  z-index: 4;
+  display: none !important;
 }
 
 .glow-petal {
