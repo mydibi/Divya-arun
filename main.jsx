@@ -103,38 +103,7 @@ useEffect(() => {
         <>
           
 
-<div className="falling-petals" aria-hidden="true">
-  {Array.from({ length: 16 }, (_, i) => (
-    <div
-      className="glow-petal"
-      key={i}
-      style={{
-        "--x": `${(i * 67) % 100}%`,
-        "--size": `${9 + (i % 4) * 2}px`,
-        "--speed": `${10 + (i % 6) * 2}s`,
-        "--drift": `${(i % 2 === 0 ? 1 : -1) * (35 + (i % 3) * 15)}px`,
-        "--delay": `${-(i % 12) * 1.3}s`,
-        "--spin": `${i % 2 === 0 ? 360 : -360}deg`,
-        "--sway": `${3 + (i % 4)}s`,
-        "--petal-color": [
-          "#f8c7d4",
-          "#f4b6c7",
-          "#f9dce3",
-          "#eaa8bb"
-        ][i % 4]
-      }}
-    >
-      <div className="glow-petal-inner">
-        <svg viewBox="0 0 40 40">
-          <path
-            d="M20 2 C25 8,34 16,29 27 C26 34,22 38,20 39 C18 38,14 34,11 27 C6 16,15 8,20 2 Z"
-            fill="var(--petal-color)"
-          />
-        </svg>
-      </div>
-    </div>
-  ))}
-</div>
+
 
 
           <header className="site-header">
