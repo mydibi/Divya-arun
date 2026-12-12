@@ -155,7 +155,7 @@ useEffect(() => {
 
 
           {/* CELEBRATION CARDS */}
-          <section className="celebration-section" id="celebration">
+          <section className="celebration-section animate-on-scroll" id="celebration">
             <div className="section-heading">
               <p className="eyebrow">THE CELEBRATION</p>
               <h2>
@@ -209,7 +209,7 @@ useEffect(() => {
           </section>
 
           {/* TWO-DAY TIMELINE */}
-          <section className="timeline-section page" id="timeline">
+          <section className="timeline-section page animate-on-scroll" id="timeline">
             <p className="eyebrow">SAVE THE DATE</p>
             <h2>
               Two days of
@@ -245,7 +245,7 @@ useEffect(() => {
           </section>
 
           {/* RECEPTION INVITATION */}
-          <section className="reception-section page" id="reception">
+          <section className="reception-section page animate-on-scroll" id="reception">
             <div className="reception-card">
               <p className="eyebrow">YOU ARE CORDIALLY INVITED TO OUR</p>
               <div className="reception-flower">✿</div>
@@ -268,7 +268,7 @@ useEffect(() => {
           </section>
 
           {/* COUNTDOWN */}
-          <section className="countdown-section page">
+         <section className="countdown-section page animate-on-scroll">
             <p className="eyebrow">COUNTING THE MOMENTS</p>
             <h2>
               Until we say
@@ -285,7 +285,7 @@ useEffect(() => {
           </section>
 
           {/* CLOSING */}
-          <footer className="closing-section">
+          <footer className="closing-section animate-on-scroll">
             <div className="closing-flower">♥</div>
             <p className="eyebrow">
               YOUR PRESENCE WILL MAKE OUR DAY
