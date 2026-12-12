@@ -98,37 +98,44 @@ function App() {
             </a>
           </header>
 
-          {/* INSIDE COVER */}
-          <section className="name-cover page" id="invitation">
-            <div className="cover-ornament">❧　✧　❧</div>
-            <p className="small-gold">TOGETHER WITH OUR FAMILIES</p>
+          
+{/* INSIDE COVER */}
+<section className="name-cover page" id="invitation">
+  <div className="cover-ornament reveal delay-1">
+    ❧　✧　❧
+  </div>
 
-            <h1>
-              <span>Arun A</span>
-              <b>&amp;</b>
-              <span>Divya S</span>
-            </h1>
+  <p className="small-gold reveal delay-2">
+    TOGETHER WITH OUR FAMILIES
+  </p>
 
-            <div className="gold-rule">
-              <span>✧</span>
-            </div>
+  <h1 className="reveal delay-3">
+    <span>Arun A</span>
+    <b>&amp;</b>
+    <span>Divya S</span>
+  </h1>
 
-            <p className="cover-message">
-              With the blessings of our families,
-              <br />
-              we joyfully invite you to celebrate our wedding.
-            </p>
+  <div className="gold-rule reveal delay-4">
+    <span>✧</span>
+  </div>
 
-            <div className="cover-date">
-              <span>FRIDAY</span>
-              <strong>15</strong>
-              <span>JANUARY 2027</span>
-            </div>
+  <p className="cover-message reveal delay-5">
+    With the blessings of our families,
+    <br />
+    we joyfully invite you to celebrate our wedding.
+  </p>
 
-            <a className="scroll-cue" href="#celebration">
-              SCROLL TO EXPLORE ↓
-            </a>
-          </section>
+  <div className="cover-date reveal delay-6">
+    <span>FRIDAY</span>
+    <strong>15</strong>
+    <span>JANUARY 2027</span>
+  </div>
+
+  <a className="scroll-cue reveal delay-7" href="#celebration">
+    SCROLL TO EXPLORE ↓
+  </a>
+</section>
+
 
           {/* CELEBRATION CARDS */}
           <section className="celebration-section" id="celebration">
