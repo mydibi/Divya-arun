@@ -911,65 +911,21 @@ body {
     animation: none;
   }
 }
+
+/* Scroll animation - repeat on scroll up and down */
 .animate-on-scroll {
   opacity: 0;
   transform: translateY(45px);
-  transition: opacity 1s ease, transform 1s ease;
 }
 
 .animate-on-scroll.show-content {
-  opacity: 1;
-  transform: translateY(0);
+  animation: scrollReveal 1.2s ease both;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .animate-on-scroll {
-    opacity: 1;
-    transform: none;
-    transition: none;
-  }
-}
-/* Scroll reveal animation for all sections */
-.animate-on-scroll {
-  opacity: 0;
-  transform: translateY(45px);
-  transition: opacity 1.2s ease, transform 1.2s ease;
-}
-
-.animate-on-scroll.show-content {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* Animate individual cards */
-.show-content .event-card,
-.show-content .timeline-item,
-.show-content .reception-card,
-.show-content .count-grid div {
-  animation: elegantReveal 1.2s ease both;
-}
-
-.show-content .event-card:nth-child(2),
-.show-content .timeline-item:nth-child(2) {
-  animation-delay: 0.3s;
-}
-
-.show-content .count-grid div:nth-child(2) {
-  animation-delay: 0.15s;
-}
-
-.show-content .count-grid div:nth-child(3) {
-  animation-delay: 0.3s;
-}
-
-.show-content .count-grid div:nth-child(4) {
-  animation-delay: 0.45s;
-}
-
-@keyframes elegantReveal {
+@keyframes scrollReveal {
   from {
     opacity: 0;
-    transform: translateY(30px);
+    transform: translateY(45px);
   }
   to {
     opacity: 1;
@@ -981,6 +937,6 @@ body {
   .animate-on-scroll {
     opacity: 1;
     transform: none;
-    transition: none;
+    animation: none;
   }
 }
