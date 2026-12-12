@@ -127,7 +127,7 @@ useEffect(() => {
       <div className="glow-petal-inner">
         <svg viewBox="0 0 40 40">
           <path
-            d="M20 3 C29 3,36 11,35 21 C34 30,26 36,20 38 C14 36,6 30,5 21 C4 11,11 3,20 3 Z"
+            d="M20 2 C25 8,34 16,29 27 C26 34,22 38,20 39 C18 38,14 34,11 27 C6 16,15 8,20 2 Z"
             fill="var(--petal-color)"
           />
         </svg>
