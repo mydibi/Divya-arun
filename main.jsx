@@ -18,7 +18,24 @@ function App() {
     const timer = setInterval(() => setNow(new Date()), 1000);
     return () => clearInterval(timer);
   }, []);
+useEffect(() => {
+  if (!opened) return;
 
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show-content');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+
+  document.querySelectorAll('.animate-on-scroll').forEach((element) => {
+    observer.observe(element);
+  });
+
+  return () => observer.disconnect();
+}, [opened]);
   const target = new Date('2027-01-15T00:00:00+05:30');
   const diff = Math.max(0, target.getTime() - now.getTime());
   const days = Math.floor(diff / 86400000);
