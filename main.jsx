@@ -275,12 +275,11 @@ useEffect(() => {
 <section className="reception-section page animate-on-scroll" id="reception">
   <div className="reception-card">
 
-    <p className="eyebrow">YOU ARE CORDIALLY INVITED TO</p>
+    <p className="eyebrow">YOU ARE CORDIALLY INVITED TO OUR</p>
 
     <div className="reception-flower">✿</div>
 
-    <p className="reception-subtitle">Wedding</p>
-    <h2 className="reception-title">Reception</h2>
+    <h2 className="reception-title">Wedding Reception</h2>
 
     <p className="reception-date">
       <CalendarIcon /> &nbsp; SUNDAY · 17 JANUARY 2027
