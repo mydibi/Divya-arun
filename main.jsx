@@ -4,7 +4,7 @@ import { createRoot } from 'react-dom/client';
 import './style.css';
 
 const weddingMap =
-  'https://www.google.com/maps/search/?api=1&query=Guruvayur+Temple+Kerala';
+  'https://www.google.com/maps/search/?api=1&query=Guruvayur+Sree+Krishna+Temple+Kerala';
 const functionMap =
   'https://www.google.com/maps/search/?api=1&query=Vishnu+Inn+East+Nada+Guruvayur';
 const receptionMap =
@@ -180,8 +180,8 @@ useEffect(() => {
                 <div className="event-location">
                   <span>⌖</span>
                   <div>
-                    <strong>Guruvayoor Temple</strong>
-                    <small>Guruvayoor, Kerala</small>
+                    <strong>Guruvayur Sree Krishna Temple</strong>
+                    <small>Guruvayur, Kerala</small>
                   </div>
                 </div>
 
@@ -200,7 +200,7 @@ useEffect(() => {
                   <span>⌖</span>
                   <div>
                     <strong>Vishnu Inn, East Nada</strong>
-                    <small>Guruvayoor</small>
+                    <small>Guruvayur</small>
                   </div>
                 </div>
 
@@ -230,8 +230,8 @@ useEffect(() => {
                 </div>
                 <div className="timeline-content">
                   <h3>Wedding Day</h3>
-                  <p>Guruvayoor Temple</p>
-                  <small>Wedding function · 12:10 PM – 12:30 PM</small>
+                  <p>⌖ &nbsp; Guruvayur Sree Krishna Temple</p>
+                  <small>◷ &nbsp; Wedding function · 12:10 PM – 12:30 PM</small>
                 </div>
               </article>
 
@@ -242,8 +242,8 @@ useEffect(() => {
                 </div>
                 <div className="timeline-content">
                   <h3>Wedding Reception</h3>
-                  <p>Sabaris Convention Centre</p>
-                  <small>Haripad · 5:00 PM onwards</small>
+                  <p>⌖ &nbsp; Sabaris Convention Centre</p>
+                  <small>⌖ Haripad &nbsp; · &nbsp; ◷ 5:30 PM onwards</small>
                 </div>
               </article>
             </div>
@@ -260,7 +260,7 @@ useEffect(() => {
               <div className="reception-divider">✧</div>
 
               <h3>Sabaris Convention Centre</h3>
-              <p className="reception-place">Haripad, Kerala</p>
+              <p className="reception-place">⌖ &nbsp; Haripad, Kerala</p>
 
               <div className="reception-time">
                 ◷ &nbsp; 5:00 PM ONWARDS
