@@ -96,14 +96,14 @@ useEffect(() => {
 
           <p className="open-hint">TAP THE SEAL TO OPEN</p>
           <p className="envelope-date">
-            15 JANUARY 2027&nbsp; · &nbsp;GURUVAYOOR
+            15 JANUARY 2027&nbsp; · &nbsp;GURUVAYUR
           </p>
         </section>
       ) : (
         <>
           
 <div className="falling-petals" aria-hidden="true">
-  {Array.from({ length: 14 }, (_, i) => (
+  {Array.from({ length: 19 }, (_, i) => (
     <div
       className="petal"
       key={i}
@@ -218,7 +218,7 @@ useEffect(() => {
                 <p className="event-date"><CalendarIcon /> 15 January 2027 · Friday</p>
 
                 <div className="event-location">
-                  <span>⌖</span>
+                  <span><LocationIcon /></span>
                   <div>
                     <strong>Vishnu Inn, East Nada</strong>
                     <small>Guruvayur</small>
