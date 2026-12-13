@@ -822,61 +822,7 @@ body {
 }
 
 
-/* 16 Glowing Falling Wedding Petals */
 
-.falling-petals {
-  display: none !important;
-}
-
-.glow-petal {
-  position: absolute;
-  top: -30px;
-  left: var(--x);
-  width: var(--size);
-  height: var(--size);
-  animation: glowPetalFall var(--speed) linear var(--delay) infinite;
-  will-change: transform;
-}
-
-.glow-petal-inner {
-  width: 100%;
-  height: 100%;
-  animation: glowPetalSway var(--sway) ease-in-out infinite alternate;
-}
-
-.glow-petal svg {
-  width: 100%;
-  height: 100%;
-  display: block;
-  filter:
-    drop-shadow(0 0 4px rgba(220, 70, 125, 0.9))
-    drop-shadow(0 0 9px rgba(235, 100, 155, 0.7))
-    drop-shadow(0 0 15px rgba(220, 80, 130, 0.45));
-}
-
-@keyframes glowPetalFall {
-  from {
-    transform: translate3d(0, -5vh, 0) rotate(0deg);
-  }
-  to {
-    transform: translate3d(var(--drift), 110vh, 0) rotate(var(--spin));
-  }
-}
-
-@keyframes glowPetalSway {
-  from {
-    transform: translateX(-15px) rotate(-20deg) scaleY(0.8);
-  }
-  to {
-    transform: translateX(15px) rotate(20deg) scaleY(1);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .falling-petals {
-    display: none;
-  }
-}
 
 
 /* ELEGANT SECOND PAGE REVEAL */
