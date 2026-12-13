@@ -781,7 +781,11 @@ body {
   }
 .timeline-content p {
   white-space: nowrap;
-  font-size: 12px;
+  font-size: 15px;
+}
+  .timeline-content small {
+  white-space: nowrap;
+  font-size: 14px;
 }
   .timeline-item:before {
     left: -40px;
