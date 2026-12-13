@@ -300,7 +300,7 @@ useEffect(() => {
 
     <div className="reception-flower">✿</div>
 
-    <h2 className="reception-title">Wedding Reception</h2>
+    <h2 className="reception-title">RECEPTION</h2>
 
     <p className="reception-date">
       <CalendarIcon /> &nbsp; SUNDAY · 17 JANUARY 2027
