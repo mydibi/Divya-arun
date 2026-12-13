@@ -1078,3 +1078,48 @@ body {
   width: 14px !important;
   height: 14px !important;
 }
+/* FINAL FIX: VENUE AND TIME ICON ALIGNMENT */
+
+.event-location {
+  display: flex !important;
+  flex-direction: row;
+  align-items: flex-start !important;
+  justify-content: center;
+  gap: 14px;
+}
+
+.event-location > span {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 22px;
+  margin-top: 1px;
+  flex-shrink: 0;
+}
+
+.event-location > span .detail-icon {
+  width: 18px !important;
+  height: 18px !important;
+}
+
+/* Keep venue name and location text together */
+.event-location > div {
+  text-align: left;
+}
+
+/* Align clock exactly with the time text */
+.event-time {
+  display: flex !important;
+  flex-direction: row;
+  align-items: center !important;
+  justify-content: center;
+  gap: 8px;
+  line-height: 1.4;
+}
+
+.event-time .detail-icon {
+  width: 16px !important;
+  height: 16px !important;
+  flex-shrink: 0;
+}
