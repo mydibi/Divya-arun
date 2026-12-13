@@ -243,12 +243,51 @@ useEffect(() => {
               <em>happiness</em>
             </h2>
 
-            <div className="timeline">
-              <article className="timeline-item">
-                <div className="timeline-date">
-                  <strong>15</strong>
-                  <span>JAN</span>
-                </div>
+            
+<div className="glass-timeline">
+
+  {/* WEDDING DAY */}
+  <article className="glass-timeline-item">
+    <div className="glass-timeline-dot"></div>
+
+    <div className="glass-event-card">
+      <h3>Wedding Day</h3>
+      <h4>15 January 2027</h4>
+
+      <p>
+        <LocationIcon />
+        <span>Guruvayur Sree Krishna Temple</span>
+      </p>
+
+      <small>
+        <ClockIcon />
+        <span>Wedding function · 12:10 PM – 12:30 PM</span>
+      </small>
+    </div>
+  </article>
+
+  {/* WEDDING RECEPTION */}
+  <article className="glass-timeline-item">
+    <div className="glass-timeline-dot"></div>
+
+    <div className="glass-event-card">
+      <h3>Wedding Reception</h3>
+      <h4>17 January 2027</h4>
+
+      <p>
+        <LocationIcon />
+        <span>Sabaris Convention Centre, Haripad</span>
+      </p>
+
+      <small>
+        <ClockIcon />
+        <span>5:30 PM onwards</span>
+      </small>
+    </div>
+  </article>
+
+</div>
+
                 <div className="timeline-content">
                   <h3>Wedding Day</h3>
                   <p><LocationIcon /> &nbsp; Guruvayur Sree Krishna Temple</p>
