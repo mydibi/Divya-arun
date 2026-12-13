@@ -1047,3 +1047,34 @@ body {
   width: 18px;
   height: 18px;
 }
+/* FIX VENUE LOCATION ICON ALIGNMENT */
+.event-location {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 14px;
+}
+
+.event-location > span {
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: center;
+  padding-top: 4px;
+  line-height: 1;
+}
+
+.event-location > span .detail-icon {
+  width: 18px !important;
+  height: 18px !important;
+}
+
+/* FIX TIME ICON SIZE */
+.event-time {
+  display: flex !important;
+  align-items: center !important;
+  gap: 7px;
+}
+
+.event-time .detail-icon {
+  width: 14px !important;
+  height: 14px !important;
+}
