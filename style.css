@@ -1274,3 +1274,81 @@ body {
     width: 23px;
   }
 }
+
+/* TRANSPARENT GLASS BOXES - SAVE THE DATE */
+
+.glass-timeline {
+  width: 100%;
+  max-width: 850px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.glass-timeline-item {
+  margin-bottom: 35px;
+}
+
+.glass-event-card {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 18px;
+  padding: 30px 25px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+.glass-event-card h3 {
+  color: #fff4e8;
+  font-family: Georgia, serif;
+  font-size: 30px;
+  font-weight: 400;
+  margin: 0 0 12px;
+}
+
+.glass-event-card h4 {
+  color: #d6b34f;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: 400;
+  margin: 0 0 25px;
+}
+
+.glass-event-card p,
+.glass-event-card small {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  color: #f0d8f5;
+  font-size: 16px;
+  margin-top: 18px;
+}
+
+.glass-event-card svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: #e5bd50;
+}
+
+@media (max-width: 600px) {
+  .glass-event-card {
+    padding: 24px 14px;
+    border-radius: 18px;
+  }
+
+  .glass-event-card h3 {
+    font-size: 24px;
+  }
+
+  .glass-event-card h4 {
+    font-size: 19px;
+  }
+
+  .glass-event-card p,
+  .glass-event-card small {
+    font-size: 13px;
+  }
+}
