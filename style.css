@@ -1025,3 +1025,10 @@ body {
   width: 19px;
   height: 19px;
 }
+/* Matching location and time icon sizes */
+.event-location .detail-icon,
+.event-time .detail-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
