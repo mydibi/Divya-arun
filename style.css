@@ -1025,101 +1025,45 @@ body {
   width: 19px;
   height: 19px;
 }
-/* Matching location and time icon sizes */
-.event-location .detail-icon,
-.event-time .detail-icon {
-  width: 18px;
-  height: 18px;
-  flex-shrink: 0;
-}
-/* Align location icons with the venue name */
+/* FIX LOCATION AND TIME ICON ALIGNMENT */
+
 .event-location {
+  display: flex;
+  flex-direction: row;
   align-items: flex-start;
+  justify-content: center;
+  gap: 12px;
 }
 
 .event-location > span {
   display: flex;
   align-items: center;
-  padding-top: 3px;
-}
-
-.event-location .detail-icon {
+  justify-content: center;
   width: 18px;
   height: 18px;
-}
-/* FIX VENUE LOCATION ICON ALIGNMENT */
-.event-location {
-  display: flex !important;
-  align-items: flex-start !important;
-  gap: 14px;
-}
-
-.event-location > span {
-  display: flex !important;
-  align-items: flex-start !important;
-  justify-content: center;
-  padding-top: 4px;
-  line-height: 1;
-}
-
-.event-location > span .detail-icon {
-  width: 18px !important;
-  height: 18px !important;
-}
-
-/* FIX TIME ICON SIZE */
-.event-time {
-  display: flex !important;
-  align-items: center !important;
-  gap: 7px;
-}
-
-.event-time .detail-icon {
-  width: 14px !important;
-  height: 14px !important;
-}
-/* FINAL FIX: VENUE AND TIME ICON ALIGNMENT */
-
-.event-location {
-  display: flex !important;
-  flex-direction: row;
-  align-items: flex-start !important;
-  justify-content: center;
-  gap: 14px;
-}
-
-.event-location > span {
-  display: flex !important;
-  align-items: center;
-  justify-content: center;
-  width: 20px;
-  height: 22px;
-  margin-top: 1px;
+  margin-top: 2px;
   flex-shrink: 0;
 }
 
 .event-location > span .detail-icon {
-  width: 18px !important;
-  height: 18px !important;
+  width: 18px;
+  height: 18px;
 }
 
-/* Keep venue name and location text together */
 .event-location > div {
   text-align: left;
 }
 
-/* Align clock exactly with the time text */
 .event-time {
-  display: flex !important;
-  flex-direction: row;
-  align-items: center !important;
+  display: flex;
+  align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 7px;
   line-height: 1.4;
 }
 
 .event-time .detail-icon {
-  width: 16px !important;
-  height: 16px !important;
+  width: 14px;
+  height: 14px;
   flex-shrink: 0;
 }
