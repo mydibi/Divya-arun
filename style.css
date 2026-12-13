@@ -1083,3 +1083,194 @@ body {
   height: 14px;
   flex-shrink: 0;
 }
+
+/* SAVE THE DATE SECTION */
+
+.save-date-section {
+  background: #1b1030;
+  color: #fff4e8;
+  min-height: 100vh;
+  padding: 100px 7% 120px;
+  overflow: hidden;
+}
+
+.save-date-heading {
+  text-align: center;
+  margin-bottom: 110px;
+}
+
+.save-date-heading p {
+  color: #d9b34f;
+  letter-spacing: 6px;
+  font-size: 14px;
+  margin-bottom: 45px;
+}
+
+.save-date-heading h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 7vw, 68px);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.save-date-heading h2 span {
+  display: block;
+  color: #c49a43;
+  font-style: italic;
+}
+
+/* GLASS TIMELINE */
+
+.glass-timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  padding-left: 44px;
+}
+
+.glass-timeline::before {
+  content: "";
+  position: absolute;
+  left: 1px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #d6b34f;
+}
+
+.glass-timeline-item {
+  position: relative;
+  margin-bottom: 70px;
+}
+
+.glass-timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.glass-timeline-dot {
+  position: absolute;
+  left: -44px;
+  top: 85px;
+  width: 22px;
+  height: 22px;
+  background: #e5bd50;
+  border: 5px solid #1b1030;
+  outline: 2px solid #e5bd50;
+  border-radius: 50%;
+  z-index: 2;
+}
+
+/* TRANSPARENT GLASS BOX */
+
+.glass-event-card {
+  background: rgba(255, 255, 255, 0.075);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(235, 218, 255, 0.55);
+  border-radius: 30px;
+  padding: 35px 28px;
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+.glass-event-card h3 {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  font-weight: 400;
+  margin: 0 0 18px;
+  color: #fff5ed;
+}
+
+.glass-event-card h4 {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  font-weight: 400;
+  color: #e8bd55;
+  margin: 0 0 32px;
+}
+
+.glass-event-detail {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 22px;
+  color: #f0d8f5;
+  font-size: 18px;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.glass-icon {
+  color: #e9c66e;
+  font-size: 25px;
+  width: 28px;
+  flex-shrink: 0;
+  text-align: center;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+  .save-date-section {
+    padding: 85px 18px 90px;
+  }
+
+  .save-date-heading {
+    margin-bottom: 75px;
+  }
+
+  .save-date-heading p {
+    font-size: 12px;
+    letter-spacing: 4px;
+  }
+
+  .save-date-heading h2 {
+    font-size: 43px;
+  }
+
+  .glass-timeline {
+    padding-left: 28px;
+  }
+
+  .glass-timeline::before {
+    left: 1px;
+  }
+
+  .glass-timeline-dot {
+    left: -28px;
+    top: 65px;
+    width: 18px;
+    height: 18px;
+  }
+
+  .glass-timeline-item {
+    margin-bottom: 42px;
+  }
+
+  .glass-event-card {
+    padding: 26px 15px;
+    border-radius: 23px;
+  }
+
+  .glass-event-card h3 {
+    font-size: 25px;
+  }
+
+  .glass-event-card h4 {
+    font-size: 25px;
+    margin-bottom: 25px;
+  }
+
+  .glass-event-detail {
+    justify-content: flex-start;
+    gap: 9px;
+    font-size: 14px;
+    margin-top: 17px;
+  }
+
+  .glass-icon {
+    font-size: 20px;
+    width: 23px;
+  }
+}
