@@ -288,25 +288,7 @@ useEffect(() => {
 
 </div>
 
-                <div className="timeline-content">
-                  <h3>Wedding Day</h3>
-                  <p><LocationIcon /> &nbsp; Guruvayur Sree Krishna Temple</p>
-                  <small><ClockIcon /> &nbsp; Wedding function · 12:10 PM – 12:30 PM</small>
-                </div>
-              </article>
-
-              <article className="timeline-item">
-                <div className="timeline-date">
-                  <strong>17</strong>
-                  <span>JAN</span>
-                </div>
-                <div className="timeline-content">
-                  <h3>Wedding Reception</h3>
-                  <p><LocationIcon /> &nbsp; Sabaris Convention Centre, Haripad</p>
-                   <small><ClockIcon /> &nbsp; 5:30 PM onwards</small>
-                </div>
-              </article>
-            </div>
+               
           </section>
 
           
