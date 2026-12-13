@@ -438,7 +438,11 @@ body {
   color: #b18a4e;
   font-size: 20px;
 }
-
+.event-location .detail-icon {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+}
 .event-location strong {
   display: block;
   color: #34244d;
@@ -947,8 +951,8 @@ body {
 
 /* Elegant outline icons for date, time and location */
 .detail-icon {
-  width: 21px;
-  height: 21px;
+  width: 17px;
+  height: 17px;
   stroke: currentColor;
   fill: none;
   stroke-width: 1.8;
