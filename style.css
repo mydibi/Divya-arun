@@ -1032,3 +1032,18 @@ body {
   height: 18px;
   flex-shrink: 0;
 }
+/* Align location icons with the venue name */
+.event-location {
+  align-items: flex-start;
+}
+
+.event-location > span {
+  display: flex;
+  align-items: center;
+  padding-top: 3px;
+}
+
+.event-location .detail-icon {
+  width: 18px;
+  height: 18px;
+}
