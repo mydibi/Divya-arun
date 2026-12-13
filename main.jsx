@@ -109,20 +109,20 @@ useEffect(() => {
       key={i}
       style={{
         "--x": `${(i * 71) % 100}%`,
-        "--size": `${8 + (i % 4) * 2}px`,
+        "--size": `${10 + (i % 4) * 2}px`,
         "--drift": `${(i % 2 === 0 ? 1 : -1) * (35 + (i % 3) * 15)}px`,
         "--spin": `${i % 2 === 0 ? 360 : -360}deg`,
         "--fall-duration": `${12 + (i % 5) * 2}s`,
         "--sway-duration": `${4 + (i % 3)}s`,
         "--delay": `${-(i % 12)}s`,
-        "--opacity": `${0.35 + (i % 3) * 0.07}`
+        "--opacity": `${0.65 + (i % 3) * 0.1}`
       }}
     >
       <div className="petal-inner">
         <svg viewBox="0 0 40 40">
           <path
             d="M20 3 C29 3, 36 11, 35 21 C34 30, 26 36, 20 38 C14 36, 6 30, 5 21 C4 11, 11 3, 20 3 Z"
-            fill={["#f8c7d4", "#f4b6c7", "#f9dce3", "#eaa8bb"][i % 4]}
+           fill={["#ed9bb5", "#e88eaa", "#f2b0c3", "#df829f"][i % 4]}
           />
         </svg>
       </div>
