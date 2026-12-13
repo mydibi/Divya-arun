@@ -233,65 +233,60 @@ useEffect(() => {
               </article>
             </div>
           </section>
+         
+{/* TWO-DAY TIMELINE */}
+<section className="timeline-section page animate-on-scroll" id="timeline">
 
-          {/* TWO-DAY TIMELINE */}
-          <section className="timeline-section page animate-on-scroll" id="timeline">
-            <p className="eyebrow">SAVE THE DATE</p>
-            <h2>
-              Two days of
-              <br />
-              <em>happiness</em>
-            </h2>
+  <p className="eyebrow">SAVE THE DATE</p>
 
-            
-<div className="glass-timeline">
+  <h2>
+    Two days of
+    <br />
+    <em>happiness</em>
+  </h2>
 
-  {/* WEDDING DAY */}
-  <article className="glass-timeline-item">
-    <div className="glass-timeline-dot"></div>
+  <div className="glass-timeline">
 
-    <div className="glass-event-card">
-      <h3>Wedding Day</h3>
-      <h4>15 January 2027</h4>
+    {/* WEDDING DAY */}
+    <article className="glass-timeline-item">
+      <div className="glass-event-card">
+        <h3>Wedding Day</h3>
+        <h4>15 January 2027</h4>
 
-      <p>
-        <LocationIcon />
-        <span>Guruvayur Sree Krishna Temple</span>
-      </p>
+        <p>
+          <LocationIcon />
+          <span>Guruvayur Sree Krishna Temple</span>
+        </p>
 
-      <small>
-        <ClockIcon />
-        <span>Wedding function · 12:10 PM – 12:30 PM</span>
-      </small>
-    </div>
-  </article>
+        <small>
+          <ClockIcon />
+          <span>Wedding function · 12:10 PM – 12:30 PM</span>
+        </small>
+      </div>
+    </article>
 
-  {/* WEDDING RECEPTION */}
-  <article className="glass-timeline-item">
-    <div className="glass-timeline-dot"></div>
+    {/* WEDDING RECEPTION */}
+    <article className="glass-timeline-item">
+      <div className="glass-event-card">
+        <h3>Wedding Reception</h3>
+        <h4>17 January 2027</h4>
 
-    <div className="glass-event-card">
-      <h3>Wedding Reception</h3>
-      <h4>17 January 2027</h4>
+        <p>
+          <LocationIcon />
+          <span>Sabaris Convention Centre, Haripad</span>
+        </p>
 
-      <p>
-        <LocationIcon />
-        <span>Sabaris Convention Centre, Haripad</span>
-      </p>
+        <small>
+          <ClockIcon />
+          <span>5:30 PM onwards</span>
+        </small>
+      </div>
+    </article>
 
-      <small>
-        <ClockIcon />
-        <span>5:30 PM onwards</span>
-      </small>
-    </div>
-  </article>
+  </div>
 
-</div>
+</section>
 
-               
-          </section>
-
-          
 {/* RECEPTION INVITATION */}
 <section className="reception-section page animate-on-scroll" id="reception">
   <div className="reception-card">
