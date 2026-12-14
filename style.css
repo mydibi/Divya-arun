@@ -1359,7 +1359,7 @@ body {
 }
 /* Reduce reception heading size */
 .reception-section .reception-title {
-  font-size: 42px !important;
+  font-size: 45px !important;
   line-height: 1.2;
   max-width: 100%;
   margin-left: auto;
