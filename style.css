@@ -1153,11 +1153,10 @@ body {
   position: absolute;
   left: -44px;
   top: 85px;
-  width: 22px;
-  height: 22px;
+  width: 10px;
+  height: 10px;
   background: #e5bd50;
-  border: 5px solid #1b1030;
-  outline: 2px solid #e5bd50;
+  border: 2px solid #1b1030;
   border-radius: 50%;
   z-index: 2;
 }
@@ -1239,12 +1238,12 @@ body {
     left: 1px;
   }
 
-  .glass-timeline-dot {
-    left: -28px;
-    top: 65px;
-    width: 18px;
-    height: 18px;
-  }
+.glass-timeline-dot {
+  left: -28px;
+  top: 65px;
+  width: 10px;
+  height: 10px;
+}
 
   .glass-timeline-item {
     margin-bottom: 42px;
@@ -1386,17 +1385,3 @@ body {
   position: relative;
 }
 
-.glass-timeline-item::before {
-  content: "";
-  position: absolute;
-  left: -36px;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
-  background: #2b0a3d;
-  border: 2px solid #d6c21a;
-  box-shadow: 0 0 0 3px #2b0a3d;
-  z-index: 2;
-}
