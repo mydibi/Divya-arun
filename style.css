@@ -1378,3 +1378,6 @@ body {
   font-size: 27px !important;
   font-weight: 600 !important;
 }
+.reception-section .reception-title {
+  text-transform: none !important;
+}
