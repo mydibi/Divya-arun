@@ -1151,7 +1151,7 @@ body {
 
 .glass-timeline-dot {
   position: absolute;
-  left: -49px;
+  left: -10px;
   top: 50%;
   transform: translateY(-50%);
   width: 10px;
