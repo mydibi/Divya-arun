@@ -1151,14 +1151,17 @@ body {
 
 .glass-timeline-dot {
   position: absolute;
-  left: -44px;
-  top: 85px;
+  left: -49px;
+  top: 50%;
+  transform: translateY(-50%);
   width: 10px;
   height: 10px;
   background: #e5bd50;
   border: 2px solid #1b1030;
   border-radius: 50%;
-  z-index: 2;
+  outline: 1px solid #e5bd50;
+  z-index: 5;
+}
 }
 
 /* TRANSPARENT GLASS BOX */
@@ -1239,10 +1242,9 @@ body {
   }
 
 .glass-timeline-dot {
-  left: -28px;
-  top: 65px;
-  width: 10px;
-  height: 10px;
+  left: -33px;
+  top: 50%;
+  transform: translateY(-50%);
 }
 
   .glass-timeline-item {
