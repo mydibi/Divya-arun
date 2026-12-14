@@ -1356,24 +1356,16 @@ body {
     font-size: 36px;
 }
 }
-/* Reduce reception heading size */
-.reception-section .reception-title {
-  font-size: 42px !important;
-  line-height: 1.2;
-  max-width: 100%;
-  margin-left: auto;
-  margin-right: auto;
-}
-
 /* Reception heading */
 .reception-section .reception-title {
   font-size: 42px !important;
+  line-height: 1.2;
   font-weight: 500;
   letter-spacing: 1px;
-}
-
-.reception-section .reception-title {
   text-transform: none !important;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 /* Timeline circle dots */
