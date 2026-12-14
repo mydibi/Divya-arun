@@ -1379,7 +1379,7 @@ body {
 
 .reception-venue {
   font-family: 'Cormorant Garamond', serif !important;
-  font-size: 38px !important;
+  font-size: 34px !important;
   font-weight: 500 !important;
   letter-spacing: 0.3px !important;
   color: #351044;
@@ -1392,7 +1392,7 @@ body {
 
 @media (max-width: 600px) {
   .reception-venue {
-    font-size: 27px !important;
+    font-size: 24px !important;
     letter-spacing: 0 !important;
   }
 }
