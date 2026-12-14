@@ -249,7 +249,8 @@ useEffect(() => {
 
     {/* WEDDING DAY */}
     <article className="glass-timeline-item">
-      <div className="glass-event-card">
+  <span className="glass-timeline-dot" aria-hidden="true"></span>
+  <div className="glass-event-card">
         <h3>Wedding Day</h3>
         <h4>15 January 2027</h4>
 
@@ -267,7 +268,8 @@ useEffect(() => {
 
     {/* WEDDING RECEPTION */}
     <article className="glass-timeline-item">
-      <div className="glass-event-card">
+  <span className="glass-timeline-dot" aria-hidden="true"></span>
+  <div className="glass-event-card">
         <h3>Wedding Reception</h3>
         <h4>17 January 2027</h4>
 
