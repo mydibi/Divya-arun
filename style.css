@@ -1360,7 +1360,7 @@ body {
 /* FIX RECEPTION HEADING SIZE */
 
 .reception-card .reception-title {
-  font-size: 42px !important;
+  font-size: 30px !important;
   line-height: 1.15 !important;
   letter-spacing: 1px !important;
   width: 100%;
