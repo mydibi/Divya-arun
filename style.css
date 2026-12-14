@@ -1365,3 +1365,9 @@ body {
   margin-left: auto;
   margin-right: auto;
 }
+/* Reception venue styling */
+.reception-section .reception-venue {
+  font-size: 30px !important;
+  font-weight: 600 !important;
+  line-height: 1.3;
+}
