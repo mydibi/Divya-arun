@@ -1357,21 +1357,21 @@ body {
     font-size: 36px;
 }
 }
-/* FIX RECEPTION HEADING SIZE */
+/* FINAL RECEPTION HEADING SIZE FIX */
 
 .reception-card .reception-title {
-  font-size: 30px !important;
-  line-height: 1.15 !important;
-  letter-spacing: 1px !important;
+  font-size: 28px !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0 !important;
   width: 100%;
   max-width: 100%;
+  margin: 0 auto 22px;
   text-align: center;
-  margin-left: auto;
-  margin-right: auto;
+  overflow-wrap: anywhere;
 }
 
 @media (max-width: 600px) {
   .reception-card .reception-title {
-    font-size: 34px !important;
+    font-size: 25px !important;
   }
 }
