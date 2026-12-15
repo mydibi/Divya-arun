@@ -1396,3 +1396,18 @@ body {
     letter-spacing: 0 !important;
   }
 }
+@media (max-width: 600px) {
+  .glass-timeline {
+    padding-left: 28px !important;
+  }
+
+  .glass-timeline-dot {
+    left: -35px !important;
+    width: 16px;
+    height: 16px;
+    background: #d6b34f;
+    border: 5px solid #1b1030;
+    border-radius: 50%;
+    outline: 1px solid #d6b34f;
+  }
+}
